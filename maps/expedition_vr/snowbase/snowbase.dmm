@@ -165,6 +165,16 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
+/obj/effect/landmark/start/captain,
 /turf/simulated/floor/plating,
 /area/tether_away/snowbase/hall)
 "bW" = (
@@ -432,19 +442,34 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/tether_away/snowbase/engineering)
+"eA" = (
+/turf/simulated/floor/cult,
+/area/tether_away/snowbase/outside)
 "eD" = (
-/obj/structure/cable{
-	icon_state = "4-8"
+/obj/machinery/space_heater,
+/obj/machinery/light,
+/obj/machinery/firealarm{
+	dir = 8
 	},
-/turf/simulated/floor/tiled,
-/area/tether_away/snowbase/mess)
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "eH" = (
-/obj/structure/cable{
-	icon_state = "4-8"
+/obj/structure/toilet{
+	dir = 4
 	},
-/obj/structure/table/bench/wooden,
-/turf/simulated/floor/tiled,
-/area/tether_away/snowbase/mess)
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/machinery/button/remote/airlock{
+	dir = 1;
+	id = "snowbathroom1";
+	name = "Door Bolt Control";
+	pixel_x = -7;
+	pixel_y = -26;
+	specialfunctions = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "eI" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/glass_external/public{
@@ -489,6 +514,10 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/engineering)
+"fi" = (
+/obj/structure/prop/fantasy/redbanner_standing,
+/turf/simulated/mineral/floor/cave/snowbase,
+/area/tether_away/snowbase/outside)
 "fk" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/structure/grille,
@@ -505,6 +534,11 @@
 /obj/machinery/portable_atmospherics/canister/phoron,
 /turf/simulated/floor/plating/snowbase,
 /area/tether_away/snowbase/fuelstorage)
+"fs" = (
+/turf/simulated/mineral/floor/cave/snowbase{
+	outdoors = 1
+	},
+/area/tether_away/snowbase/outside)
 "fu" = (
 /obj/machinery/portable_atmospherics/canister/phoron,
 /obj/machinery/light{
@@ -628,6 +662,9 @@
 /obj/vehicle/train/trolley/trailer/random,
 /turf/simulated/floor/plating/snowbase,
 /area/tether_away/snowbase/garage)
+"hm" = (
+/turf/simulated/wall/wood,
+/area/tether_away/snowbase/outside)
 "hn" = (
 /obj/effect/decal/cleanable/cobweb2,
 /obj/effect/overlay/snow/floor,
@@ -635,9 +672,7 @@
 /turf/simulated/floor/plating/snowbase,
 /area/tether_away/snowbase/outside)
 "hp" = (
-/obj/machinery/alarm{
-	dir = 4
-	},
+/obj/structure/table/woodentable,
 /turf/simulated/floor/carpet,
 /area/tether_away/snowbase/bunkroomone)
 "hr" = (
@@ -1416,6 +1451,9 @@
 	},
 /turf/simulated/floor/carpet/brown,
 /area/tether_away/snowbase/mess)
+"qj" = (
+/turf/simulated/wall/dungeon,
+/area/tether_away/snowbase/outside)
 "ql" = (
 /obj/structure/bed/chair/comfy/rounded,
 /turf/simulated/floor/carpet,
@@ -1491,6 +1529,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/morgue)
+"re" = (
+/obj/structure/closet/crate/wooden,
+/obj/random/fantasy_item,
+/obj/random/potion,
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/tether_away/snowbase/outside)
 "rp" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/airlock/glass_external/public{
@@ -1733,14 +1777,18 @@
 /obj/structure/bed/chair/sofa/right/black{
 	dir = 4
 	},
+/obj/machinery/light{
+	dir = 8
+	},
 /turf/simulated/floor/carpet/brown,
 /area/tether_away/snowbase/mess)
 "tr" = (
 /turf/simulated/wall/r_wall,
 /area/tether_away/snowbase/bunkroomone)
 "tw" = (
-/turf/simulated/wall/r_wall,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/vending/deluxe_dinner,
+/turf/simulated/floor/tiled/eris/cafe,
+/area/tether_away/snowbase/mess)
 "tD" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
@@ -1767,6 +1815,10 @@
 /obj/random/flashlight,
 /turf/simulated/floor/plating/snowbase,
 /area/tether_away/snowbase/outside)
+"ua" = (
+/obj/item/weapon/gun/energy/gun/burst,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "um" = (
 /obj/structure/table/steel_reinforced,
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
@@ -1943,6 +1995,14 @@
 	},
 /turf/simulated/floor/tiled/dark,
 /area/tether_away/snowbase/security)
+"vQ" = (
+/obj/machinery/light,
+/obj/item/weapon/cell/device/weapon/recharge,
+/obj/item/weapon/cell/device/weapon/recharge,
+/obj/item/weapon/cell/device/weapon/recharge,
+/obj/item/weapon/cell/device/weapon/recharge,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "vV" = (
 /obj/structure/table/bench/steel,
 /turf/simulated/floor/tiled/dark,
@@ -2127,14 +2187,11 @@
 "xH" = (
 /obj/machinery/vending/dinnerware,
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "xQ" = (
-/obj/machinery/vending/boozeomat,
-/obj/machinery/light{
-	dir = 1
-	},
+/obj/machinery/vending/food,
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "xT" = (
 /obj/machinery/mineral/output,
 /obj/machinery/mineral/stacking_unit_console{
@@ -2169,19 +2226,20 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/research)
+"yc" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 6
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "yg" = (
-/obj/structure/table/standard,
-/obj/machinery/chemical_dispenser/bar_alc/full,
-/obj/item/weapon/reagent_containers/food/drinks/shaker{
-	pixel_x = -10;
-	pixel_y = 11
-	},
+/obj/machinery/vending/coffee,
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "ym" = (
-/obj/machinery/light{
-	dir = 8
-	},
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
 /turf/simulated/floor/tiled/monotile,
 /area/tether_away/snowbase/mess)
@@ -2214,18 +2272,13 @@
 /turf/simulated/floor/tiled/steel_ridged,
 /area/tether_away/snowbase/security)
 "yP" = (
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
-	dir = 4
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
 /obj/effect/floor_decal/steeldecal/steel_decals5{
 	dir = 8
 	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "yR" = (
@@ -2369,14 +2422,12 @@
 /turf/simulated/mineral/crystal_shiny/snowbase,
 /area/tether_away/snowbase/outside)
 "At" = (
-/obj/machinery/light{
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/structure/table/woodentable,
-/obj/item/weapon/storage/pill_bottle/dice,
-/obj/item/weapon/deck/cards,
-/turf/simulated/floor/carpet,
-/area/tether_away/snowbase/bunkroomone)
+/obj/structure/table/bench/wooden,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/mess)
 "AA" = (
 /obj/item/clothing/shoes/boots/winter/medical,
 /obj/item/clothing/suit/storage/hooded/wintercoat/medical,
@@ -2411,11 +2462,18 @@
 /area/tether_away/snowbase/surgery)
 "AL" = (
 /obj/structure/table/standard,
+/obj/item/weapon/reagent_containers/food/drinks/shaker{
+	pixel_x = -10;
+	pixel_y = 11
+	},
+/obj/machinery/chemical_dispenser/bar_soft/full{
+	dir = 4
+	},
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "AO" = (
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "AQ" = (
 /obj/structure/sign/signnew/danger,
 /turf/unsimulated/wall,
@@ -2431,15 +2489,11 @@
 /turf/simulated/floor/tiled/steel_ridged,
 /area/tether_away/snowbase/research)
 "Be" = (
-/obj/machinery/door/firedoor/glass/talon,
-/obj/structure/table/reinforced,
-/obj/machinery/door/blast/shutters{
-	dir = 4;
-	id = "snowbasekitchen";
-	name = "Kitchen Shutter"
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
-/turf/simulated/floor,
-/area/tether_away/snowbase/kitchen)
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "Bm" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/simulated/floor/tiled,
@@ -2502,9 +2556,6 @@
 "BQ" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
-	},
-/obj/machinery/light{
-	dir = 8
 	},
 /obj/machinery/recharge_station,
 /turf/simulated/floor/tiled,
@@ -2685,6 +2736,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/research)
+"CX" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 6
+	},
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "De" = (
 /obj/effect/floor_decal/corner/red{
 	dir = 10
@@ -2749,6 +2806,10 @@
 "DL" = (
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mining)
+"DM" = (
+/obj/structure/prop/fantasy/pinkbanner_standing,
+/turf/simulated/mineral/floor/cave/snowbase,
+/area/tether_away/snowbase/outside)
 "DS" = (
 /obj/machinery/computer/med_data/laptop{
 	dir = 4
@@ -2760,6 +2821,10 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/tether_away/snowbase/medbay)
+"DT" = (
+/obj/item/weapon/rig/hazard,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "Eb" = (
 /obj/structure/bed/chair/office/dark{
 	dir = 8
@@ -2865,11 +2930,12 @@
 /turf/simulated/floor/tiled/monotile,
 /area/tether_away/snowbase/hall)
 "Ey" = (
-/obj/machinery/door/firedoor/glass/talon,
-/obj/structure/grille,
-/obj/structure/window/reinforced/full,
-/turf/simulated/floor/plating,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock{
+	id_tag = "snowbathroom1"
+	},
+/turf/simulated/floor/tiled/steel_ridged,
+/area/tether_away/snowbase/bunkroomone)
 "EA" = (
 /obj/machinery/light{
 	dir = 8
@@ -2877,11 +2943,12 @@
 /turf/simulated/floor/reinforced,
 /area/tether_away/snowbase/research)
 "EF" = (
+/obj/machinery/chemical_dispenser/bar_alc/full{
+	dir = 4
+	},
 /obj/structure/table/standard,
-/obj/item/weapon/material/kitchen/rollingpin,
-/obj/item/weapon/material/knife,
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "EG" = (
 /obj/structure/table/reinforced,
 /obj/item/weapon/folder/blue{
@@ -2898,17 +2965,12 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/multipurposeroom)
 "EM" = (
-/obj/machinery/atmospherics/unary/vent_pump/on{
-	dir = 4
-	},
+/obj/machinery/light,
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "ER" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 10
-	},
 /turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/mess)
 "ES" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 1
@@ -2925,9 +2987,13 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "EY" = (
-/obj/structure/closet/secure_closet/personal/cabinet{
-	anchored = 1
-	},
+/obj/structure/table/woodentable,
+/obj/item/weapon/storage/pill_bottle/dice,
+/obj/item/weapon/deck/cards,
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
+"Fa" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /turf/simulated/floor/carpet,
 /area/tether_away/snowbase/bunkroomone)
 "Fh" = (
@@ -3016,6 +3082,19 @@
 /obj/item/weapon/storage/box/donut,
 /turf/simulated/floor/tiled/steel_ridged,
 /area/tether_away/snowbase/security)
+"FU" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/item/weapon/gun/energy/imperial,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "FW" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3044,7 +3123,9 @@
 /area/tether_away/snowbase/security)
 "Gk" = (
 /obj/random/multiple/corp_crate,
-/turf/simulated/floor/outdoors/snow/snowbase,
+/turf/simulated/mineral/floor/cave/snowbase{
+	outdoors = 1
+	},
 /area/tether_away/snowbase/outside)
 "Gq" = (
 /obj/structure/cable{
@@ -3097,6 +3178,12 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/tether_away/snowbase/medbay)
+"GD" = (
+/obj/structure/closet/crate/wooden,
+/obj/random/fantasy_item,
+/obj/random/fantasy_item,
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/tether_away/snowbase/outside)
 "GH" = (
 /obj/item/weapon/storage/firstaid/toxin,
 /obj/item/weapon/storage/firstaid/o2,
@@ -3133,6 +3220,14 @@
 	},
 /turf/simulated/floor/tiled/white,
 /area/tether_away/snowbase/surgery)
+"GN" = (
+/obj/structure/simple_door/iron,
+/obj/component_adder/lock{
+	color = "yellow";
+	id = "snowkey1"
+	},
+/turf/simulated/floor/cult,
+/area/tether_away/snowbase/outside)
 "GO" = (
 /obj/structure/table/standard,
 /obj/item/weapon/storage/firstaid/regular,
@@ -3274,39 +3369,37 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/hall)
 "Ia" = (
-/obj/structure/table/standard,
-/obj/item/weapon/reagent_containers/glass/beaker,
-/obj/item/weapon/reagent_containers/dropper,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/alarm,
+/obj/structure/bed/chair/comfy/black,
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "Ib" = (
-/obj/machinery/chem_master/condimaster,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/atmospherics/unary/vent_scrubber/on{
+	dir = 1
+	},
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "Id" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/structure/toilet{
+	dir = 4
+	},
+/obj/machinery/light/small{
+	dir = 1
+	},
+/obj/machinery/button/remote/airlock{
+	dir = 1;
+	id = "snowbathroom2";
+	name = "Door Bolt Control";
+	pixel_x = -7;
+	pixel_y = -26;
+	specialfunctions = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Ig" = (
-/obj/machinery/door/firedoor/glass/talon,
-/obj/structure/table/reinforced,
-/obj/item/weapon/reagent_containers/food/condiment/small/saltshaker{
-	pixel_x = -3
-	},
-/obj/item/weapon/reagent_containers/food/condiment/small/peppermill{
-	pixel_x = 3
-	},
-/obj/machinery/door/blast/shutters{
-	dir = 4;
-	id = "snowbasekitchen";
-	name = "Kitchen Shutter"
-	},
-/turf/simulated/floor,
-/area/tether_away/snowbase/kitchen)
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/tether_away/snowbase/outside)
 "Ih" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 6
-	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
 	dir = 8
 	},
@@ -3318,21 +3411,18 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/hall)
+"Iu" = (
+/obj/item/weapon/gun/energy/lasercannon,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "Iy" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
-/obj/structure/table/bench/wooden,
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "IF" = (
 /obj/structure/table/bench/wooden,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 8
 	},
@@ -3345,7 +3435,9 @@
 /obj/effect/floor_decal/steeldecal/steel_decals5{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
+/obj/machinery/atmospherics/pipe/manifold/hidden/supply{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "IM" = (
@@ -3370,6 +3462,9 @@
 /obj/machinery/atmospherics/pipe/manifold4w/hidden/supply,
 /turf/simulated/floor/plating,
 /area/tether_away/snowbase/hall)
+"IS" = (
+/turf/simulated/mineral/cave/snowbase,
+/area/tether_away/snowbase/outside)
 "IT" = (
 /obj/machinery/mining/drill,
 /turf/simulated/floor/outdoors/snow/snowbase,
@@ -3411,6 +3506,14 @@
 /turf/simulated/floor/plating/snowbase{
 	outdoors = 1
 	},
+/area/tether_away/snowbase/outside)
+"Ji" = (
+/obj/item/key/big,
+/obj/component_adder/key{
+	color = "yellow";
+	id = "snowkey1"
+	},
+/turf/simulated/mineral/floor/cave/snowbase,
 /area/tether_away/snowbase/outside)
 "Jj" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -3677,9 +3780,14 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/hall)
 "Le" = (
-/obj/machinery/appliance/cooker/grill,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/structure/mirror{
+	pixel_y = 38
+	},
+/obj/structure/sink{
+	pixel_y = 20
+	},
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Lf" = (
 /obj/effect/overmap/visitable/sector/snowbaseplanet,
 /turf/simulated/floor/outdoors/snow/snowbase,
@@ -3713,11 +3821,19 @@
 /turf/simulated/floor/tiled/white,
 /area/tether_away/snowbase/surgery)
 "Ls" = (
-/obj/machinery/atmospherics/unary/vent_scrubber/on{
-	dir = 4
+/obj/structure/window/reinforced{
+	dir = 8
 	},
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/door/window/southleft,
+/obj/machinery/shower{
+	pixel_y = 16
+	},
+/obj/structure/curtain/open/shower,
+/turf/simulated/floor/tiled/steel_ridged,
+/area/tether_away/snowbase/bunkroomone)
+"Lx" = (
+/turf/simulated/mineral/floor/cave/snowbase,
+/area/tether_away/snowbase/outside)
 "Lz" = (
 /obj/structure/table/steel_reinforced,
 /obj/item/weapon/storage/toolbox/electrical{
@@ -3843,29 +3959,16 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/engineering)
 "MN" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/obj/machinery/light_switch{
-	dir = 8;
-	pixel_x = 30;
-	pixel_y = -5
+/obj/structure/window/reinforced{
+	dir = 4
 	},
-/obj/structure/sink/kitchen{
-	dir = 4;
-	pixel_x = 11;
-	pixel_y = 2
+/obj/machinery/door/window/southright,
+/obj/machinery/shower{
+	pixel_y = 16
 	},
-/obj/machinery/button/remote/blast_door{
-	dir = 8;
-	id = "snowbasekitchen";
-	name = "Kitchen shutters";
-	pixel_x = 27;
-	pixel_y = 6
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 10
-	},
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/structure/curtain/open/shower,
+/turf/simulated/floor/tiled/steel_ridged,
+/area/tether_away/snowbase/bunkroomone)
 "MO" = (
 /obj/structure/cable{
 	icon_state = "4-8"
@@ -3940,12 +4043,10 @@
 /turf/simulated/floor/carpet,
 /area/tether_away/snowbase/hall)
 "NG" = (
-/obj/machinery/space_heater,
 /obj/machinery/light_switch{
 	dir = 8;
 	pixel_x = 30
 	},
-/obj/machinery/light,
 /turf/simulated/floor/carpet,
 /area/tether_away/snowbase/bunkroomone)
 "NH" = (
@@ -3957,15 +4058,12 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/hall)
 "NI" = (
-/obj/structure/cable{
-	icon_state = "2-4"
+/obj/machinery/light{
+	dir = 1
 	},
-/turf/simulated/floor/tiled,
-/area/tether_away/snowbase/mess)
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "NO" = (
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
 /obj/structure/cable{
 	icon_state = "2-4"
 	},
@@ -4059,6 +4157,19 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/morgue)
+"OJ" = (
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 8
+	},
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/item/clothing/suit/storage/hooded/explorer,
+/turf/simulated/floor/tiled,
+/area/tether_away/snowbase/hall)
 "OM" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
@@ -4118,38 +4229,25 @@
 /turf/simulated/floor/tiled/steel_ridged,
 /area/tether_away/snowbase/hall)
 "Pf" = (
-/obj/machinery/appliance/cooker/oven,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/machinery/light{
+	dir = 8
+	},
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Pj" = (
-/obj/structure/cable{
-	icon_state = "2-4"
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 9
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 5
+/obj/effect/floor_decal/steeldecal/steel_decals10{
+	dir = 10
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 5
-	},
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Pl" = (
+/obj/machinery/door/airlock,
 /obj/machinery/door/firedoor/glass/talon,
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 8
-	},
-/obj/machinery/door/airlock/freezer{
-	name = "Kitchen";
-	req_access = null
-	},
 /turf/simulated/floor/tiled/steel_ridged,
-/area/tether_away/snowbase/kitchen)
+/area/tether_away/snowbase/bunkroomone)
 "Pn" = (
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -4160,19 +4258,24 @@
 /turf/simulated/floor/plating,
 /area/tether_away/snowbase/hall)
 "Po" = (
-/obj/structure/table/bench/wooden,
-/obj/structure/cable{
-	icon_state = "1-8"
+/obj/structure/table/woodentable,
+/obj/item/weapon/reagent_containers/food/condiment/small/saltshaker{
+	pixel_x = -3;
+	pixel_y = 4
+	},
+/obj/item/weapon/reagent_containers/food/condiment/small/peppermill{
+	pixel_x = 2;
+	pixel_y = 7
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "Pr" = (
-/obj/structure/closet/secure_closet/freezer/fridge,
-/obj/machinery/alarm{
-	dir = 1
+/obj/machinery/door/firedoor/glass,
+/obj/machinery/door/airlock{
+	id_tag = "snowbathroom2"
 	},
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/turf/simulated/floor/tiled/steel_ridged,
+/area/tether_away/snowbase/bunkroomone)
 "Ps" = (
 /obj/structure/cable{
 	icon_state = "1-2"
@@ -4337,41 +4440,22 @@
 /turf/simulated/floor/tiled/monotile,
 /area/tether_away/snowbase/atmospherics)
 "Rc" = (
-/obj/structure/closet/secure_closet/freezer/meat,
-/obj/machinery/light,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/structure/table/glass,
+/obj/random/soap,
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Rf" = (
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/carton/flour,
-/obj/item/weapon/reagent_containers/food/condiment/spacespice,
-/obj/item/weapon/reagent_containers/food/condiment/spacespice,
-/obj/item/weapon/reagent_containers/food/condiment/carton/sugar,
-/obj/item/weapon/reagent_containers/food/condiment/carton/sugar,
-/obj/item/weapon/reagent_containers/food/condiment/small/saltshaker,
-/obj/item/weapon/reagent_containers/food/condiment/small/saltshaker,
-/obj/item/weapon/reagent_containers/food/condiment/small/peppermill,
-/obj/item/weapon/reagent_containers/food/condiment/small/peppermill,
-/obj/structure/closet,
-/obj/random/donkpocketbox,
-/obj/item/weapon/storage/box/beakers{
-	name = "box of measuring cups";
-	pixel_x = 2;
-	pixel_y = 3;
-	starts_with = list(/obj/item/weapon/reagent_containers/glass/beaker/measuring_cup = 7)
+/obj/structure/table/glass,
+/obj/item/weapon/reagent_containers/spray/cleaner,
+/obj/item/weapon/storage/firstaid/regular{
+	pixel_y = 3
 	},
-/obj/item/weapon/reagent_containers/food/condiment/enzyme,
-/obj/item/weapon/reagent_containers/food/condiment/enzyme,
-/obj/structure/cable,
-/obj/machinery/power/apc,
-/turf/simulated/floor/tiled/eris/cafe,
-/area/tether_away/snowbase/kitchen)
+/obj/item/device/healthanalyzer,
+/obj/machinery/light{
+	dir = 4
+	},
+/turf/simulated/floor/tiled/white,
+/area/tether_away/snowbase/bunkroomone)
 "Rh" = (
 /obj/structure/sign/signnew/memetic,
 /turf/unsimulated/wall,
@@ -4445,7 +4529,9 @@
 /area/tether_away/snowbase/medbay)
 "RL" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
+/obj/machinery/light{
+	dir = 8
+	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mess)
 "RN" = (
@@ -4947,6 +5033,12 @@
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/engineering)
+"UX" = (
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen{
+	outdoors = 1;
+	edge_blending_priority = 6
+	},
+/area/tether_away/snowbase/outside)
 "UY" = (
 /obj/fiftyspawner/uranium,
 /obj/structure/table/steel_reinforced,
@@ -5112,14 +5204,9 @@
 /turf/simulated/floor/tiled/white,
 /area/tether_away/snowbase/medbay)
 "Wv" = (
-/obj/machinery/atmospherics/pipe/simple/hidden/supply{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
-	dir = 8
-	},
-/turf/simulated/floor/tiled,
-/area/tether_away/snowbase/mess)
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
+/turf/simulated/floor/carpet,
+/area/tether_away/snowbase/bunkroomone)
 "Ww" = (
 /obj/structure/closet/crate,
 /obj/structure/window/reinforced,
@@ -5156,12 +5243,8 @@
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mining)
 "WF" = (
-/obj/structure/table/bench/wooden,
-/obj/structure/cable{
-	icon_state = "4-8"
-	},
-/turf/simulated/floor/tiled,
-/area/tether_away/snowbase/mess)
+/turf/simulated/wall/stonelogs,
+/area/tether_away/snowbase/outside)
 "WG" = (
 /obj/machinery/door/firedoor/glass/talon,
 /obj/structure/grille,
@@ -5219,6 +5302,11 @@
 /obj/structure/cable/green,
 /turf/simulated/floor/plating,
 /area/tether_away/snowbase/reactor)
+"Xh" = (
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen{
+	outdoors = 1
+	},
+/area/tether_away/snowbase/outside)
 "Xm" = (
 /obj/structure/sink/kitchen{
 	pixel_y = 20
@@ -7117,7 +7205,7 @@ ab
 ab
 ab
 ab
-XV
+fs
 Gk
 ab
 ak
@@ -7259,8 +7347,8 @@ ah
 it
 mX
 ab
-XV
-XV
+fs
+fs
 ab
 ab
 ab
@@ -7401,15 +7489,15 @@ ak
 it
 it
 ab
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
 XV
 XV
 XV
@@ -7543,15 +7631,15 @@ aP
 it
 it
 it
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
 XV
 XV
 XV
@@ -7685,15 +7773,15 @@ aP
 it
 it
 it
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
 XV
 XV
 XV
@@ -7827,15 +7915,15 @@ aP
 it
 it
 ab
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
+fs
 XV
 XV
 XV
@@ -7969,12 +8057,12 @@ aP
 it
 zv
 ab
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
 sT
 sT
 sT
@@ -8111,12 +8199,12 @@ ab
 ab
 ab
 ab
-XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
+fs
 sT
 sT
 sT
@@ -8253,11 +8341,11 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
+fs
 sT
 sT
 sT
@@ -8395,10 +8483,10 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
 ab
 ab
 ab
@@ -8537,12 +8625,12 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
 ab
-Qf
+hn
 it
 st
 ab
@@ -8679,12 +8767,12 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-ab
-Qf
+fs
+fs
+fs
+fs
+it
+it
 it
 it
 ab
@@ -8821,12 +8909,12 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
 ab
-it
+Qf
 it
 it
 it
@@ -8963,12 +9051,12 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+fs
+fs
+fs
+fs
 ab
-hn
+Qf
 it
 it
 ab
@@ -12975,17 +13063,17 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
 tr
 tr
 tr
 tr
 tr
 tr
-XV
+tr
+tr
+tr
+tr
+tr
 XV
 XV
 ZX
@@ -13117,17 +13205,17 @@ XV
 XV
 IZ
 IZ
-IZ
-IZ
-IZ
-IZ
 tr
-EY
+eH
+tr
+Id
+tr
+Pv
 hp
-At
-XS
+Pv
+hp
+Pv
 tr
-XV
 XV
 XV
 ZX
@@ -13256,20 +13344,20 @@ XV
 XV
 XV
 XV
-tw
-tw
+Dy
+hs
+hs
+tr
 Ey
-Ey
-Ey
-tw
-tw
-tw
-Pv
+tr
+Pr
+tr
+NI
 Nr
-Uf
-Uf
+CX
+Wv
+Ib
 Uo
-XV
 XV
 ZX
 ZX
@@ -13397,21 +13485,21 @@ XV
 XV
 XV
 XV
-tw
-tw
+Dy
+Dy
 AL
 EF
-Ia
+tr
 Le
 Pf
-Ib
-tw
+AO
+tr
 EY
-Nr
+Uf
+Be
 Nr
 Nr
 Uo
-XV
 XV
 ZX
 ZX
@@ -13539,21 +13627,21 @@ XV
 XV
 XV
 XV
-tw
+Dy
 xH
+ER
+ER
+tr
+Le
 AO
 AO
-AO
-AO
-AO
-Pr
-tw
-Pv
-Nr
+tr
+XS
+Uf
+Be
 Nr
 ql
 Uo
-XV
 XV
 ZX
 ZX
@@ -13681,21 +13769,21 @@ XV
 XV
 XV
 XV
-tw
+Dy
 xQ
-AO
+ER
 EM
-AO
+tr
 Ls
-AO
+Pj
 Rc
-tw
-EY
+Pl
 Nr
 Nr
-Nr
+yc
+Fa
+Ib
 Uo
-XV
 Br
 ZX
 ZX
@@ -13823,21 +13911,21 @@ XV
 XV
 XV
 XV
-tw
+Dy
 yg
-AO
 ER
-Id
+ER
+tr
 MN
 Pj
 Rf
-tw
-Pv
+tr
+Ia
 Sv
 Mc
 NG
+eD
 tr
-XV
 XV
 ZX
 ZX
@@ -13965,15 +14053,15 @@ XV
 Dy
 Dy
 Dy
+Dy
 tw
-tw
-Be
-Be
-Ig
-tw
+ER
+ER
+tr
+tr
 Pl
-tw
-tw
+tr
+tr
 tr
 tr
 SQ
@@ -14251,11 +14339,11 @@ ta
 ta
 ta
 yq
-Bv
-EW
+Cj
+Cj
 Iy
 Cj
-WF
+Bv
 EW
 hs
 FG
@@ -14395,9 +14483,9 @@ ta
 yq
 Bv
 EW
-IF
+At
 Cj
-WF
+Bv
 EX
 hs
 OB
@@ -14535,11 +14623,11 @@ kc
 pt
 ta
 yq
-Cj
-Cj
-Wv
+Bv
+Po
+IF
 Ng
-eD
+Cj
 BW
 Dy
 RZ
@@ -14679,9 +14767,9 @@ ta
 yq
 Cj
 Cj
-Wv
+Iy
 bH
-eD
+Cj
 Ro
 RU
 Si
@@ -14819,11 +14907,11 @@ kB
 pt
 ta
 yq
-Cj
-Cj
-Wv
+Bv
+EX
+IF
 Nt
-eH
+Bv
 RE
 Dy
 OB
@@ -14962,11 +15050,11 @@ ta
 ta
 yq
 Bv
-EX
+Fq
 IF
 Cj
-WF
-EW
+Bv
+Po
 hs
 OB
 Sj
@@ -15103,11 +15191,11 @@ ta
 ta
 ta
 yq
+Cj
+Cj
+Iy
+Cj
 Bv
-Fq
-IF
-NI
-Po
 EW
 hs
 OB
@@ -16099,8 +16187,8 @@ cW
 dI
 CQ
 vb
-rK
-hr
+OJ
+DT
 Zz
 Cm
 DS
@@ -16241,8 +16329,8 @@ aF
 bY
 De
 FT
-rK
-hr
+FU
+Iu
 fk
 Cn
 Eb
@@ -16384,7 +16472,7 @@ dQ
 Df
 aN
 rK
-hr
+ua
 fk
 Cq
 Wr
@@ -16526,7 +16614,7 @@ yR
 Dl
 aN
 rK
-OD
+vQ
 Zz
 RJ
 Wr
@@ -20013,11 +20101,11 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
+hm
+Ig
+Ig
+hm
+hm
 XV
 XV
 XV
@@ -20143,23 +20231,23 @@ XV
 XV
 XV
 XV
+Ig
+Ig
+WF
+WF
+WF
+WF
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+hm
+Ig
+Ig
+Ig
+hm
 XV
 XV
 XV
@@ -20285,23 +20373,23 @@ XV
 XV
 XV
 XV
+Ig
+Ig
+Ig
+Ig
+Ig
+WF
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+hm
+Ig
+Ig
+Ig
+Ig
 XV
 XV
 XV
@@ -20427,23 +20515,23 @@ XV
 XV
 XV
 XV
+Ig
+Ig
+Ig
+Ig
+Ig
+Ig
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+Ig
+Ig
+Ig
+Ig
+Ig
 XV
 XV
 XV
@@ -20569,23 +20657,23 @@ XV
 XV
 XV
 XV
+WF
+Ig
+re
+Ig
+Ig
+Ig
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+hm
+Ig
+Ig
+Ig
+Ig
 XV
 XV
 XV
@@ -20711,23 +20799,23 @@ XV
 XV
 XV
 XV
+WF
+Ig
+Ig
+Ig
+Ig
+WF
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+hm
+GD
+Ig
+Ig
+hm
 XV
 XV
 XV
@@ -20853,23 +20941,23 @@ XV
 XV
 XV
 XV
+WF
+WF
+Ig
+Ig
+WF
+WF
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+hm
+hm
+hm
+hm
+hm
 XV
 XV
 XV
@@ -20990,7 +21078,7 @@ HC
 "}
 (110,1,1) = {"
 HC
-XV
+IS
 XV
 XV
 XV
@@ -21132,8 +21220,8 @@ HC
 "}
 (111,1,1) = {"
 HC
-XV
-XV
+IS
+IS
 XV
 XV
 XV
@@ -21274,13 +21362,13 @@ HC
 "}
 (112,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -21416,15 +21504,15 @@ HC
 "}
 (113,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -21558,17 +21646,17 @@ HC
 "}
 (114,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -21637,7 +21725,7 @@ XV
 XV
 XV
 XV
-XV
+Xh
 XV
 XV
 XV
@@ -21700,20 +21788,20 @@ HC
 "}
 (115,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -21772,14 +21860,14 @@ XV
 XV
 XV
 XV
+Ig
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
+Xh
 XV
 XV
 XV
@@ -21842,6 +21930,22 @@ HC
 "}
 (116,1,1) = {"
 HC
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -21856,15 +21960,17 @@ XV
 XV
 XV
 XV
+WF
+WF
+WF
+Ig
+Ig
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
+sT
+sT
+sT
 XV
 XV
 XV
@@ -21890,38 +21996,20 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-sT
-sT
 sT
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-sT
-XV
-XV
+Xh
+Xh
 XV
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
+Xh
 XV
 XV
 XV
@@ -21984,6 +22072,23 @@ HC
 "}
 (117,1,1) = {"
 HC
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -21997,13 +22102,16 @@ XV
 XV
 XV
 XV
+Ig
+Ig
+re
+Ig
+Ig
 XV
-XV
-XV
-XV
-XV
-XV
-XV
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -22023,18 +22131,6 @@ XV
 sT
 sT
 sT
-sT
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
 XV
 XV
 XV
@@ -22047,23 +22143,15 @@ XV
 XV
 XV
 XV
-XV
-sT
-sT
-sT
-XV
+Xh
+Xh
+Xh
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+Xh
 XV
 XV
 XV
@@ -22126,6 +22214,23 @@ HC
 "}
 (118,1,1) = {"
 HC
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -22139,28 +22244,11 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+Ig
+Ig
+Ig
+Ig
+WF
 sT
 sT
 sT
@@ -22196,16 +22284,16 @@ XV
 XV
 XV
 XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
+Xh
 XV
 XV
 XV
@@ -22268,6 +22356,23 @@ HC
 "}
 (119,1,1) = {"
 HC
+IS
+IS
+qj
+qj
+qj
+qj
+qj
+qj
+qj
+qj
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -22281,39 +22386,13 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+WF
+Ig
+Ig
 sT
 sT
 sT
 sT
-XV
-XV
-XV
-XV
-XV
-XV
-XV
 sT
 sT
 XV
@@ -22325,7 +22404,8 @@ XV
 XV
 sT
 sT
-sT
+XV
+XV
 XV
 XV
 XV
@@ -22339,15 +22419,23 @@ XV
 XV
 XV
 XV
+sT
+sT
+sT
+XV
+XV
+XV
+XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+Xh
 XV
 XV
 XV
@@ -22410,6 +22498,23 @@ HC
 "}
 (120,1,1) = {"
 HC
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+qj
+qj
+qj
+IS
+IS
+Lx
+Lx
 XV
 XV
 XV
@@ -22423,26 +22528,9 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+WF
+Ig
+WF
 sT
 sT
 sT
@@ -22480,10 +22568,10 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
@@ -22552,23 +22640,23 @@ HC
 "}
 (121,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+Lx
+DM
+Lx
+Lx
 XV
 XV
 XV
@@ -22622,10 +22710,10 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
@@ -22694,23 +22782,23 @@ HC
 "}
 (122,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+Lx
+Lx
+Lx
+Lx
 XV
 XV
 XV
@@ -22764,10 +22852,10 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
@@ -22836,39 +22924,23 @@ HC
 "}
 (123,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-sT
-sT
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+GN
+Lx
+Lx
+Lx
+Lx
 XV
 XV
 XV
@@ -22885,6 +22957,22 @@ XV
 XV
 sT
 sT
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+XV
+sT
+sT
 sT
 XV
 XV
@@ -22906,10 +22994,10 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
+Xh
+Xh
+Xh
+Xh
 XV
 XV
 XV
@@ -22978,23 +23066,23 @@ HC
 "}
 (124,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+Lx
+Lx
+Lx
+Lx
 XV
 XV
 XV
@@ -23048,9 +23136,9 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
+Xh
+Xh
+Xh
 XV
 XV
 XV
@@ -23120,23 +23208,23 @@ HC
 "}
 (125,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+Lx
+fi
+Lx
+Lx
 XV
 XV
 XV
@@ -23191,8 +23279,8 @@ XV
 XV
 XV
 XV
-XV
-XV
+Xh
+Xh
 XV
 XV
 XV
@@ -23262,23 +23350,23 @@ HC
 "}
 (126,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+eA
+eA
+eA
+eA
+eA
+eA
+qj
+qj
+qj
+qj
+IS
+Lx
+Ji
+Lx
 XV
 XV
 XV
@@ -23404,23 +23492,23 @@ HC
 "}
 (127,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+qj
+qj
+qj
+qj
+qj
+qj
+qj
+qj
+IS
+IS
+IS
+IS
+IS
+Lx
+Lx
 XV
 XV
 XV
@@ -23546,23 +23634,23 @@ HC
 "}
 (128,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -23688,6 +23776,23 @@ HC
 "}
 (129,1,1) = {"
 HC
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -23695,11 +23800,9 @@ XV
 XV
 XV
 XV
-XV
-XV
-XV
-XV
-XV
+sT
+sT
+sT
 XV
 XV
 XV
@@ -23713,21 +23816,6 @@ XV
 XV
 XV
 sT
-sT
-sT
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-sT
 XV
 XV
 XV
@@ -23764,7 +23852,7 @@ XV
 XV
 XV
 XV
-XV
+Xh
 XV
 XV
 XV
@@ -23830,22 +23918,22 @@ HC
 "}
 (130,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -23972,6 +24060,20 @@ HC
 "}
 (131,1,1) = {"
 HC
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -23981,7 +24083,8 @@ XV
 XV
 XV
 XV
-XV
+sT
+sT
 XV
 XV
 XV
@@ -23997,21 +24100,6 @@ XV
 XV
 sT
 sT
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-sT
-sT
 sT
 XV
 XV
@@ -24045,7 +24133,7 @@ XV
 XV
 XV
 XV
-XV
+UX
 XV
 XV
 XV
@@ -24114,20 +24202,20 @@ HC
 "}
 (132,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -24256,19 +24344,19 @@ HC
 "}
 (133,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -24398,16 +24486,16 @@ HC
 "}
 (134,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+IS
 XV
 XV
 XV
@@ -24540,15 +24628,15 @@ HC
 "}
 (135,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+IS
+IS
+IS
+IS
+sT
+sT
+sT
 XV
 XV
 XV
@@ -24682,14 +24770,14 @@ HC
 "}
 (136,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+sT
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -24824,12 +24912,12 @@ HC
 "}
 (137,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -24966,15 +25054,15 @@ HC
 "}
 (138,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+sT
+sT
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV
@@ -25108,17 +25196,17 @@ HC
 "}
 (139,1,1) = {"
 HC
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
-XV
+IS
+IS
+sT
+sT
+sT
+sT
+sT
+sT
+sT
+sT
+sT
 XV
 XV
 XV

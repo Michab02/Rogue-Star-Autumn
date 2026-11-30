@@ -5,8 +5,25 @@
 	base_turf = /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen
 
 
+/area/submap/glacier/frozenfarm
+	name = "POI - Frozen Farm"
+	ambience = AMBIENCE_RUINS
 
+/area/submap/glacier/iceyfarm
+	name = "POI - Icey Farm"
+	ambience = AMBIENCE_RUINS
 
+/area/submap/glacier/farmland
+	name = "POI - Lost Farmland"
+	ambience = AMBIENCE_RUINS
+
+/area/submap/glacier/frozenlake
+	name = "POI - Frozen Lake"
+	ambience = AMBIENCE_FOREBODING
+
+/area/submap/glacier/cultfarm
+	name = "POI - Cultist Farm"
+	ambience = AMBIENCE_GHOSTLY
 
 //Old POIs for reference
 /*

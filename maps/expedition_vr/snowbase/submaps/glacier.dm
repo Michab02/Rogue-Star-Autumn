@@ -2,8 +2,11 @@
 // This is so CI can validate PoIs, and ensure future changes don't break PoIs, as PoIs are loaded at runtime and the compiler can't catch errors.
 // When adding a new PoI, please add it to this list.
 #if MAP_TEST
-#include "glacier_prepper1.dmm"
-
+#include "frozenfarm.dmm"
+#include "iceyfarm.dmm"
+#include "farmland.dmm"
+#include "frozenlake.dmm"
+#include "cultfarm.dmm"
 #endif
 
 // The glacier is the mining Z-level. There is only one pool of POIs.
@@ -16,12 +19,35 @@
  * Ice Caves *
  **************/
 
-/datum/map_template/surface/glacier/farm1
+/datum/map_template/surface/glacier/frozenfarm
 	name = "Frozen Farm"
 	desc = "A farm lost to the ice."
-	mappath = 'maps/expedition_vr/snowbase/submaps/farm1.dmm'
+	mappath = 'maps/expedition_vr/snowbase/submaps/frozenfarm.dmm'
 	cost = 10
 
+/datum/map_template/surface/glacier/iceyfarm
+	name = "Icey Farm"
+	desc = "A farm lost to the ice."
+	mappath = 'maps/expedition_vr/snowbase/submaps/iceyfarm.dmm'
+	cost = 10
+
+/datum/map_template/surface/glacier/farmland
+	name = "Lost Farmland"
+	desc = "Sprawling farms lost to the ice."
+	mappath = 'maps/expedition_vr/snowbase/submaps/farmland.dmm'
+	cost = 10
+
+/datum/map_template/surface/glacier/frozenlake
+	name = "Frozen Lake"
+	desc = "A frozen lake with a shuttered cabin."
+	mappath = 'maps/expedition_vr/snowbase/submaps/frozenlake.dmm'
+	cost = 10
+
+/datum/map_template/surface/glacier/cultfarm
+	name = "Cultist Farm"
+	desc = "A farm where a terrible bargain was struck."
+	mappath = 'maps/expedition_vr/snowbase/submaps/cultfarm.dmm'
+	cost = 10
 
 /*****************
  * OLD Ice Caves *

@@ -145,9 +145,11 @@ SNOWBASE_TURF_CREATE(/turf/unsimulated/wall/planetary)
 //cold turfs
 /turf/simulated/floor/outdoors/snow/snowbase
 	SNOWBASE_SET_ATMOS
+	edge_blending_priority = 4
 
 /turf/simulated/floor/outdoors/ice/snowbase
 	SNOWBASE_SET_ATMOS
+	edge_blending_priority = 1
 
 /turf/simulated/mineral/floor/icey/snowbase
 	SNOWBASE_SET_ATMOS
@@ -175,6 +177,7 @@ SNOWBASE_TURF_CREATE(/turf/unsimulated/wall/planetary)
 	icon_edge = 'maps/expedition_vr/snowbase/snowbase_asteroid_edge.dmi'
 	sand_icon_path = 'maps/expedition_vr/snowbase/snowbase_asteroid.dmi'
 	sand_icon_state = "asteroid"
+	SNOWBASE_SET_ATMOS
 
 /turf/simulated/mineral/floor/cave/snowbase
 	icon = 'maps/expedition_vr/snowbase/snowbase_asteroid.dmi'
@@ -183,3 +186,13 @@ SNOWBASE_TURF_CREATE(/turf/unsimulated/wall/planetary)
 	sand_icon_state = "asteroid"
 	edge_blending_priority = 1
 	icon_edge = 'maps/expedition_vr/snowbase/snowbase_asteroid_edge.dmi'
+	SNOWBASE_SET_ATMOS
+
+/turf/simulated/floor/wood/alt/panel/snowbase
+	SNOWBASE_SET_ATMOS
+
+/turf/simulated/mineral/cave/snowbase/ignore_mapgen
+	ignore_mapgen = 1
+
+/turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen
+	ignore_mapgen = 1
