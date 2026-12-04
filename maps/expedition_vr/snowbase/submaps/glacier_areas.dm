@@ -25,6 +25,16 @@
 	name = "POI - Cultist Farm"
 	ambience = AMBIENCE_GHOSTLY
 
+/area/submap/glacier/frozenhome
+	name = "POI - Frozen Home"
+	ambience = AMBIENCE_RUINS
+
+
+/area/submap/glacier/collapsedstoreroom
+	name = "POI - Collapsed Storeroom"
+	ambience = AMBIENCE_RUINS
+
+
 //Old POIs for reference
 /*
 /area/submap/glacier/prepper1

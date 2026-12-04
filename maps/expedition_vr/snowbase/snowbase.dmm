@@ -666,9 +666,9 @@
 /turf/simulated/wall/wood,
 /area/tether_away/snowbase/outside)
 "hn" = (
-/obj/effect/decal/cleanable/cobweb2,
 /obj/effect/overlay/snow/floor,
 /obj/structure/salvageable/machine,
+/obj/effect/decal/cleanable/cobweb,
 /turf/simulated/floor/plating/snowbase,
 /area/tether_away/snowbase/outside)
 "hp" = (
@@ -2339,7 +2339,6 @@
 /obj/machinery/door/firedoor/glass/talon,
 /obj/machinery/door/window/brigdoor/southleft{
 	dir = 4;
-	id = null;
 	name = "Cell Door";
 	req_access = list(2)
 	},
@@ -5236,9 +5235,7 @@
 /obj/machinery/conveyor_switch/oneway{
 	id = "snowbaserefinery";
 	name = "refinery conveyor switch";
-	pixel_y = 5;
-	req_access = null;
-	req_one_access = null
+	pixel_y = 5
 	},
 /turf/simulated/floor/tiled,
 /area/tether_away/snowbase/mining)
@@ -7497,7 +7494,7 @@ fs
 fs
 fs
 fs
-fs
+XV
 XV
 XV
 XV
@@ -7639,7 +7636,7 @@ fs
 fs
 fs
 fs
-fs
+XV
 XV
 XV
 XV
@@ -7781,7 +7778,7 @@ fs
 fs
 fs
 fs
-fs
+XV
 XV
 XV
 XV
@@ -7921,10 +7918,10 @@ fs
 fs
 fs
 fs
-fs
-fs
-fs
-XV
+Gk
+sT
+sT
+sT
 XV
 XV
 XV
@@ -8057,7 +8054,7 @@ aP
 it
 zv
 ab
-fs
+Gk
 fs
 fs
 fs
@@ -8341,7 +8338,7 @@ XV
 XV
 XV
 XV
-fs
+XV
 fs
 fs
 fs
@@ -8483,7 +8480,7 @@ XV
 XV
 XV
 XV
-fs
+XV
 fs
 fs
 fs
@@ -8625,7 +8622,7 @@ XV
 XV
 XV
 XV
-fs
+XV
 fs
 fs
 fs
@@ -8767,8 +8764,8 @@ XV
 XV
 XV
 XV
-fs
-fs
+XV
+XV
 fs
 fs
 it
@@ -8909,8 +8906,8 @@ XV
 XV
 XV
 XV
-fs
-fs
+XV
+XV
 fs
 fs
 ab
@@ -9051,9 +9048,9 @@ XV
 XV
 XV
 XV
-fs
-fs
-fs
+XV
+XV
+XV
 fs
 ab
 Qf

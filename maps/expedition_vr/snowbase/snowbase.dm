@@ -190,6 +190,8 @@ SNOWBASE_TURF_CREATE(/turf/unsimulated/wall/planetary)
 
 /turf/simulated/floor/wood/alt/panel/snowbase
 	SNOWBASE_SET_ATMOS
+/turf/simulated/floor/wood/alt/panel/broken/snowbase
+	SNOWBASE_SET_ATMOS
 
 /turf/simulated/mineral/cave/snowbase/ignore_mapgen
 	ignore_mapgen = 1

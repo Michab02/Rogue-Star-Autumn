@@ -7,6 +7,12 @@
 /obj/effect/decal/remains/tajaran,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
 /area/template_noop)
+"as" = (
+/obj/structure/closet/crate/chest,
+/obj/random/potion,
+/obj/random/fantasy_item,
+/turf/simulated/floor/wood/alt,
+/area/template_noop)
 "aC" = (
 /obj/item/key,
 /obj/component_adder/key{
@@ -15,9 +21,29 @@
 	},
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"aO" = (
+/obj/structure/flora/pottedplant/dead,
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
 "aP" = (
 /obj/structure/bed/double/padded,
 /obj/item/weapon/bedsheet/browndouble,
+/turf/simulated/floor/wood/alt,
+/area/template_noop)
+"aQ" = (
+/obj/random/potion,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
+"aW" = (
+/obj/structure/closet/cabinet,
+/obj/item/weapon/reagent_containers/food/snacks/meat/human{
+	name = "frozen meat";
+	desc = "Frozen and rotten meat of uncertain provenance."
+	},
+/obj/item/weapon/reagent_containers/food/snacks/meat/human{
+	name = "frozen meat";
+	desc = "Frozen and rotten meat of uncertain provenance."
+	},
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
 "be" = (
@@ -54,6 +80,12 @@
 /obj/item/device/slow_sizegun/magic,
 /turf/simulated/floor/wood/alt/broken,
 /area/template_noop)
+"cv" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 1
+	},
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
 "cY" = (
 /obj/structure/reagent_dispensers/beerkeg/wood,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
@@ -62,27 +94,46 @@
 /obj/structure/closet/crate/chest,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
-"ds" = (
-/mob/living/simple_mob/faithless/strong,
-/turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+"dr" = (
+/obj/random/junk,
+/obj/structure/coatrack,
+/turf/simulated/floor/wood/alt/broken,
 /area/template_noop)
 "dC" = (
 /mob/living/simple_mob/hostile/seething/furry,
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"dH" = (
+/obj/item/key/big,
+/obj/component_adder/key{
+	color = "yellow";
+	id = "icefarmkey"
+	},
+/obj/structure/closet/crate/chest,
+/turf/simulated/floor/cult,
+/area/template_noop)
 "dJ" = (
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/template_noop)
+"dY" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 1
+	},
+/mob/living/simple_mob/hostile/seething/furry,
+/turf/simulated/floor/carpet/brown,
 /area/template_noop)
 "ee" = (
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"eG" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor2"
+	},
+/turf/simulated/floor/cult,
+/area/template_noop)
 "fc" = (
 /obj/structure/undies_wardrobe,
 /turf/simulated/floor/wood/alt,
-/area/template_noop)
-"fd" = (
-/obj/structure/reagent_dispensers/beerkeg/wine,
-/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "fg" = (
 /obj/structure/closet/crate/chest,
@@ -95,6 +146,10 @@
 /obj/effect/decal/remains/deer,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"fu" = (
+/mob/living/simple_mob/faithless,
+/turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
 "fA" = (
 /obj/random/awayloot,
 /obj/random/awayloot,
@@ -103,6 +158,10 @@
 /obj/item/ammo_magazine/m10mm,
 /obj/item/ammo_magazine/m10mm,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"fG" = (
+/obj/structure/reagent_dispensers/beerkeg/wine,
+/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "fQ" = (
 /obj/structure/barricade,
@@ -116,6 +175,9 @@
 /mob/living/simple_mob/hostile/seething/large,
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"gy" = (
+/turf/simulated/floor/cult,
+/area/template_noop)
 "gJ" = (
 /obj/structure/table/woodentable,
 /obj/item/weapon/paper{
@@ -126,6 +188,12 @@
 	name = "chalk"
 	},
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"gO" = (
+/obj/structure/bed/chair/sofa/brown{
+	dir = 4
+	},
+/turf/simulated/floor/carpet/brown,
 /area/template_noop)
 "gP" = (
 /obj/structure/bed/chair/wood,
@@ -144,6 +212,11 @@
 	name = "chalk"
 	},
 /turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
+"hJ" = (
+/obj/structure/table/woodentable,
+/obj/item/clothing/glasses/big_round,
+/turf/simulated/floor/wood/alt,
 /area/template_noop)
 "hL" = (
 /obj/random/potion_base,
@@ -174,14 +247,21 @@
 /obj/structure/reagent_dispensers/beerkeg/wine,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
 /area/template_noop)
+"jX" = (
+/obj/structure/bed/chair/wood{
+	dir = 1
+	},
+/mob/living/simple_mob/faithless/strong,
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor2"
+	},
+/turf/simulated/floor/wood/alt,
+/area/template_noop)
 "kd" = (
 /obj/item/weapon/material/sword/sabre{
 	color = "#FFD700"
 	},
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
-/area/template_noop)
-"km" = (
-/turf/simulated/floor/wmarble,
 /area/template_noop)
 "kr" = (
 /mob/living/simple_mob/hostile/seething/ranged,
@@ -209,10 +289,6 @@
 /area/template_noop)
 "kV" = (
 /turf/simulated/wall/stonelogs,
-/area/template_noop)
-"kY" = (
-/obj/structure/table/bench/wooden,
-/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "la" = (
 /obj/machinery/microwave/cookingpot,
@@ -242,6 +318,32 @@
 /obj/item/clothing/under/overalls,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"mv" = (
+/obj/structure/table/woodentable,
+/obj/item/weapon/paper{
+	info = "Where has He gone? He could not possibly have abandoned us, and yet his light has faded.";
+	name = "manor note"
+	},
+/obj/item/weapon/pen/crayon/blue{
+	name = "chalk"
+	},
+/turf/simulated/floor/concrete,
+/area/template_noop)
+"my" = (
+/obj/structure/table/woodentable,
+/obj/random/junk,
+/obj/item/weapon/paper{
+	info = "We have everything we need, at least as best as I can figure. Gather everyone tonight, and tell them we'll finally feel warm for the first time in a while.";
+	name = "bloody note"
+	},
+/turf/simulated/floor/wood/alt,
+/area/template_noop)
+"mz" = (
+/obj/structure/table/rack/shelf/wood,
+/obj/random/awayloot,
+/obj/random/awayloot,
+/turf/simulated/floor/concrete,
+/area/template_noop)
 "mM" = (
 /obj/item/weapon/tool/crowbar/alien/magic,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
@@ -265,12 +367,26 @@
 /obj/effect/decal/remains/tajaran,
 /turf/simulated/floor/wood/alt/broken,
 /area/template_noop)
+"om" = (
+/turf/simulated/floor/concrete,
+/area/template_noop)
+"or" = (
+/obj/structure/closet/crate/wooden,
+/obj/random/fantasy_item,
+/obj/random/material/precious,
+/obj/random/material/precious,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "oP" = (
 /obj/effect/floor_decal/spline/fancy/wood/three_quarters,
 /obj/item/weapon/reagent_containers/glass/bucket/wood,
 /turf/simulated/floor/outdoors/ice/snowbase{
 	outdoors = 0
 	},
+/area/template_noop)
+"pa" = (
+/obj/structure/reagent_dispensers/beerkeg/wood,
+/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "pe" = (
 /obj/structure/dirtybed,
@@ -282,6 +398,14 @@
 /obj/structure/fence/wood,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"pH" = (
+/obj/effect/rune,
+/turf/simulated/floor/cult,
+/area/template_noop)
+"pL" = (
+/mob/living/simple_mob/faithless/strong,
+/turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
 "pS" = (
 /obj/component_adder/key{
 	color = "yellow";
@@ -290,16 +414,27 @@
 /obj/item/key,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"pT" = (
+/obj/effect/decal/remains/tajaran,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "qd" = (
 /obj/structure/table/woodentable,
 /obj/random/junk,
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"qg" = (
+/obj/structure/barricade,
+/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "qt" = (
 /obj/structure/bed/double/padded,
 /obj/item/weapon/bedsheet/browndouble,
 /mob/living/simple_mob/hostile/seething/ranged,
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"qD" = (
+/turf/simulated/wall/log,
 /area/template_noop)
 "qW" = (
 /obj/item/device/slow_sizegun/magic,
@@ -313,6 +448,12 @@
 /obj/effect/decal/remains/tajaran,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"rc" = (
+/obj/structure/table/rack/wood,
+/obj/random/fantasy_item,
+/obj/random/potion,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "rl" = (
 /obj/item/weapon/reagent_containers/food/snacks/meat/human{
 	name = "frozen meat";
@@ -324,9 +465,19 @@
 /obj/item/weapon/material/knife/butch,
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
-"rH" = (
-/obj/structure/simple_door/wood,
-/turf/simulated/floor/wmarble,
+"sE" = (
+/obj/structure/closet/cabinet,
+/obj/item/clothing/head/wizard/fake/realistic,
+/obj/item/clothing/suit/wizrobe,
+/obj/item/clothing/shoes/sandal,
+/obj/item/weapon/staff,
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
+"sF" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mgibbl1"
+	},
+/turf/simulated/floor/cult,
 /area/template_noop)
 "sJ" = (
 /obj/structure/table/woodentable,
@@ -380,14 +531,33 @@
 /obj/random/junk,
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"tK" = (
+/obj/structure/bed/chair/wood/wings,
+/mob/living/simple_mob/hostile/seething/furry,
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
 "tL" = (
 /obj/structure/bonfire,
 /obj/item/weapon/weldingtool/alien/magic,
 /turf/simulated/floor/concrete,
 /area/template_noop)
+"tO" = (
+/turf/simulated/floor/carpet/tealcarpet,
+/area/template_noop)
+"ua" = (
+/obj/structure/table/bench/wooden,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "uc" = (
 /obj/machinery/crystal/ice,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/template_noop)
+"ud" = (
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
+"uB" = (
+/obj/structure/bed/chair/wood/wings,
+/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "vk" = (
 /obj/structure/fence/wood/corner{
@@ -402,6 +572,14 @@
 "vF" = (
 /mob/living/simple_mob/hostile/seething,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"wn" = (
+/obj/structure/closet/crate/chest,
+/obj/random/fantasy_item/better,
+/obj/random/fantasy_item,
+/obj/random/potion,
+/obj/random/potion,
+/turf/simulated/floor/cult,
 /area/template_noop)
 "wy" = (
 /obj/item/key/big,
@@ -440,9 +618,28 @@
 /obj/item/weapon/storage/belt/hydro,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"yn" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor7"
+	},
+/turf/simulated/floor/cult,
+/area/template_noop)
+"yt" = (
+/obj/structure/cult/pylon,
+/turf/simulated/floor/cult,
+/area/template_noop)
+"yK" = (
+/obj/structure/table/woodentable,
+/obj/item/weapon/material/knife/table,
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
 "Ab" = (
 /obj/structure/simple_door/wood,
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"Ao" = (
+/obj/structure/prop/statue/angel,
+/turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "AL" = (
 /obj/structure/table/bench/wooden,
@@ -455,6 +652,10 @@
 "Bk" = (
 /mob/living/simple_mob/hostile/seething/ranged,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/template_noop)
+"By" = (
+/obj/structure/bed/chair/wood/wings,
+/turf/simulated/floor/carpet/brown,
 /area/template_noop)
 "BN" = (
 /turf/simulated/floor/outdoors/ice/snowbase{
@@ -488,6 +689,12 @@
 "Dr" = (
 /turf/simulated/wall/wood,
 /area/template_noop)
+"Dy" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 1
+	},
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
 "DE" = (
 /obj/effect/decal/remains/human,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
@@ -515,6 +722,15 @@
 	outdoors = 0
 	},
 /area/template_noop)
+"FM" = (
+/obj/effect/decal/remains/tajaran,
+/turf/simulated/floor/cult,
+/area/template_noop)
+"Gx" = (
+/obj/structure/table/rack/wood,
+/obj/random/fantasy_item/better,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "GC" = (
 /obj/structure/fence/wood/end,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
@@ -540,6 +756,36 @@
 "GK" = (
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"Hl" = (
+/obj/structure/flora/pottedplant/dead,
+/turf/simulated/floor/concrete,
+/area/template_noop)
+"Hy" = (
+/obj/structure/bed/double/padded,
+/obj/item/weapon/bedsheet/browndouble,
+/mob/living/simple_mob/hostile/seething/furry,
+/turf/simulated/floor/carpet/tealcarpet,
+/area/template_noop)
+"HB" = (
+/obj/component_adder/key{
+	color = "yellow";
+	id = "cultfarmkey"
+	},
+/obj/item/key,
+/obj/structure/table/woodentable,
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
+"HK" = (
+/obj/structure/table/rack/wood,
+/obj/random/fantasy_item,
+/obj/random/material/precious,
+/obj/random/material/precious,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
+"HL" = (
+/mob/living/simple_mob/hostile/seething,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "HO" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil{
 	light_color = null;
@@ -547,13 +793,19 @@
 	},
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
 /area/template_noop)
-"HV" = (
-/obj/structure/reagent_dispensers/beerkeg/wood,
-/turf/simulated/floor/wood/alt/panel/snowbase,
-/area/template_noop)
 "HW" = (
 /obj/structure/reagent_dispensers/beerkeg/wine,
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"If" = (
+/obj/structure/bed/chair/sofa/left/brown{
+	dir = 4
+	},
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
+"Io" = (
+/mob/living/simple_mob/hostile/goliath,
+/turf/simulated/floor/cult,
 /area/template_noop)
 "Is" = (
 /obj/structure/window/basic/full,
@@ -571,6 +823,10 @@
 /obj/machinery/crystal/ice,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"JB" = (
+/obj/random/junk,
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
 "JG" = (
 /obj/structure/toilet/wooden,
 /turf/simulated/mineral/floor/cave/snowbase,
@@ -585,9 +841,25 @@
 	edge_blending_priority = 4
 	},
 /area/template_noop)
-"Km" = (
-/obj/effect/rune,
-/turf/simulated/floor/wmarble,
+"Ko" = (
+/obj/structure/prop/statue/angel,
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
+"KG" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mgibbl2"
+	},
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
+"KX" = (
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
+"Lj" = (
+/obj/structure/bed/chair/wood/wings{
+	dir = 1
+	},
+/obj/effect/decal/remains/tajaran,
+/turf/simulated/floor/carpet/tealcarpet,
 /area/template_noop)
 "Ll" = (
 /obj/structure/simple_door/wood,
@@ -596,6 +868,11 @@
 	id = "icefarmkey"
 	},
 /turf/simulated/floor/wood/alt,
+/area/template_noop)
+"Lr" = (
+/obj/structure/table/rack/shelf/wood,
+/obj/item/weapon/melee/cultblade,
+/turf/simulated/floor/concrete,
 /area/template_noop)
 "Ls" = (
 /obj/random/potion_ingredient,
@@ -647,14 +924,26 @@
 /obj/structure/flora/sif/eyes,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
 /area/template_noop)
-"Nc" = (
-/turf/simulated/floor/wood/alt/panel/snowbase,
-/area/template_noop)
 "Ng" = (
 /obj/structure/table/rack/shelf/wood,
 /obj/random/potion,
 /obj/random/fantasy_item,
 /turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
+"Of" = (
+/obj/structure/table/woodentable,
+/obj/item/trash/plate,
+/obj/item/weapon/reagent_containers/food/snacks/meat/human{
+	name = "frozen meat";
+	desc = "Frozen and rotten meat of uncertain provenance."
+	},
+/turf/simulated/floor/carpet/brown,
+/area/template_noop)
+"Oi" = (
+/obj/structure/bed/double/padded,
+/obj/item/weapon/bedsheet/browndouble,
+/mob/living/simple_mob/faithless,
+/turf/simulated/floor/wood/alt,
 /area/template_noop)
 "OD" = (
 /obj/structure/fence/wood/end{
@@ -662,9 +951,28 @@
 	},
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"OG" = (
+/obj/effect/decal/cleanable/blood,
+/turf/simulated/floor/cult,
+/area/template_noop)
+"Pg" = (
+/obj/item/stack/material/snow,
+/turf/simulated/floor/carpet/tealcarpet,
+/area/template_noop)
+"PD" = (
+/obj/structure/bed/chair/wood/wings,
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
 "PJ" = (
 /obj/item/weapon/reagent_containers/glass/pint_mug,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"PY" = (
+/obj/structure/closet/crate/chest,
+/obj/random/material/precious,
+/obj/random/material/precious,
+/obj/random/potion,
+/turf/simulated/floor/concrete,
 /area/template_noop)
 "Qz" = (
 /obj/effect/floor_decal/spline/fancy/wood/cee{
@@ -682,16 +990,36 @@
 	},
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"Rc" = (
+/obj/structure/simple_door/wood,
+/obj/component_adder/lock{
+	color = "yellow";
+	id = "cultfarmkey"
+	},
+/turf/simulated/floor/wmarble,
+/area/template_noop)
+"Rd" = (
+/mob/living/simple_mob/hostile/seething/furry,
+/turf/simulated/floor/wood/alt/panel/snowbase,
+/area/template_noop)
 "Ru" = (
 /obj/structure/reagent_dispensers/beerkeg/wood,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
+/area/template_noop)
+"Rv" = (
+/obj/structure/table/woodentable,
+/turf/simulated/floor/carpet/brown,
 /area/template_noop)
 "Rx" = (
 /mob/living/simple_mob/hostile/seething,
 /turf/simulated/mineral/floor/cave/snowbase/ignore_mapgen,
 /area/template_noop)
+"RE" = (
+/mob/living/simple_mob/hostile/seething/large,
+/turf/simulated/floor/carpet/tealcarpet,
+/area/template_noop)
 "So" = (
-/obj/structure/barricade,
+/obj/random/junk,
 /turf/simulated/floor/wood/alt/panel/snowbase,
 /area/template_noop)
 "SD" = (
@@ -701,6 +1029,12 @@
 "SW" = (
 /obj/structure/prop/rock/flat,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"Tf" = (
+/obj/structure/bed/chair/sofa/right/brown{
+	dir = 4
+	},
+/turf/simulated/floor/carpet/brown,
 /area/template_noop)
 "Tj" = (
 /obj/effect/decal/cleanable/dirt,
@@ -727,6 +1061,14 @@
 "UI" = (
 /obj/random/fantasy_item,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"UK" = (
+/obj/structure/table/woodentable,
+/obj/item/weapon/paper{
+	info = "WHERE IS HE";
+	name = "icey note"
+	},
+/turf/simulated/floor/concrete,
 /area/template_noop)
 "Vb" = (
 /obj/structure/table/woodentable,
@@ -777,6 +1119,10 @@
 	},
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
 /area/template_noop)
+"Ws" = (
+/obj/structure/flora/pottedplant/dead,
+/turf/simulated/floor/wood/alt/broken,
+/area/template_noop)
 "WA" = (
 /obj/random/junk,
 /turf/simulated/floor/wood/alt/broken,
@@ -808,6 +1154,12 @@
 /obj/random/awayloot,
 /turf/simulated/floor/wood/alt,
 /area/template_noop)
+"YO" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor5"
+	},
+/turf/simulated/floor/cult,
+/area/template_noop)
 "Zn" = (
 /turf/simulated/mineral/cave/snowbase/ignore_mapgen,
 /area/template_noop)
@@ -820,6 +1172,20 @@
 "ZL" = (
 /obj/structure/barricade,
 /turf/simulated/mineral/floor/icey/snowbase/ignore_mapgen,
+/area/template_noop)
+"ZT" = (
+/obj/item/clothing/shoes/boots/workboots/toeless,
+/obj/item/clothing/under/overalls,
+/obj/structure/closet/crate/wooden,
+/obj/random/awayloot,
+/turf/simulated/floor/wood/alt,
+/area/template_noop)
+"ZV" = (
+/obj/structure/closet/crate/chest,
+/obj/random/material/precious,
+/obj/random/material/precious,
+/obj/random/fantasy_item,
+/turf/simulated/floor/concrete,
 /area/template_noop)
 
 (1,1,1) = {"
@@ -1423,36 +1789,36 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
 hd
 hd
 hd
@@ -1565,6 +1931,12 @@ hd
 hd
 hd
 hd
+hd
+hd
+Zn
+Zn
+Zn
+Zn
 GK
 GK
 GK
@@ -1583,18 +1955,12 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
+hd
 hd
 hd
 hd
@@ -1707,6 +2073,13 @@ hd
 hd
 hd
 hd
+hd
+Zn
+Zn
+Zn
+Zn
+Zn
+Zn
 GK
 GK
 GK
@@ -1725,18 +2098,11 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
 hd
 hd
 hd
@@ -1818,7 +2184,7 @@ hd
 "}
 (8,1,1) = {"
 GK
-GK
+kV
 GK
 hd
 hd
@@ -1849,6 +2215,13 @@ hd
 hd
 hd
 hd
+Zn
+Zn
+Zn
+Zn
+Zn
+Zn
+Zn
 GK
 GK
 GK
@@ -1868,17 +2241,10 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
 hd
 hd
 hd
@@ -1960,8 +2326,8 @@ hd
 "}
 (9,1,1) = {"
 GK
+Dr
 GK
-GK
 hd
 hd
 hd
@@ -1991,9 +2357,9 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
+Zn
+Zn
+Zn
 kV
 kV
 kV
@@ -2003,24 +2369,24 @@ kV
 kV
 GK
 GK
-ds
+GK
+GK
+pL
 GK
 GK
 GK
 GK
+md
+md
+md
+fu
 GK
 GK
 GK
 GK
-GK
-ds
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
 hd
 hd
 hd
@@ -2102,8 +2468,8 @@ hd
 "}
 (10,1,1) = {"
 GK
+qD
 GK
-GK
 hd
 hd
 hd
@@ -2133,16 +2499,17 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
+Zn
+Zn
+Zn
 kV
-km
-km
-km
-km
-km
+wn
+yn
+yt
+YO
+gy
 kV
+Ao
 GK
 GK
 GK
@@ -2150,19 +2517,18 @@ GK
 GK
 GK
 GK
+md
+md
+md
+md
+md
 GK
 GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
 hd
 hd
 hd
@@ -2275,36 +2641,36 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
+Zn
+Zn
+Zn
 kV
-km
-km
-Km
-km
-km
+FM
+gy
+pH
+gy
+FM
 kV
+KX
 GK
 GK
 GK
 GK
 GK
 GK
+md
+md
+md
+md
+md
+md
+md
 GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
 hd
 hd
 hd
@@ -2418,35 +2784,35 @@ hd
 hd
 hd
 GK
-GK
-GK
+Zn
+Zn
 kV
-km
-Km
-km
-Km
-km
-rH
+yt
+pH
+Io
+pH
+gy
+Rc
+KG
 GK
 GK
 GK
 GK
 GK
 GK
+md
+md
+md
+md
+md
+md
+md
 GK
 GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
 hd
 hd
 hd
@@ -2561,14 +2927,15 @@ hd
 hd
 GK
 GK
-GK
+Zn
 kV
-km
-km
-Km
-km
-km
+eG
+gy
+pH
+sF
+gy
 kV
+KX
 GK
 GK
 GK
@@ -2576,12 +2943,11 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
+md
+md
+md
+md
+md
 GK
 GK
 GK
@@ -2705,13 +3071,13 @@ GK
 GK
 GK
 kV
-km
-km
-km
-km
-km
+dH
+FM
+yt
+gy
+OG
 kV
-GK
+Ao
 GK
 GK
 GK
@@ -2720,10 +3086,10 @@ HO
 dJ
 HO
 dJ
-HO
-dJ
-HO
-dJ
+md
+md
+md
+md
 HO
 dJ
 HO
@@ -2843,7 +3209,7 @@ hd
 hd
 hd
 hd
-GK
+hd
 GK
 GK
 kV
@@ -2855,7 +3221,7 @@ kV
 kV
 GK
 GK
-ds
+fu
 GK
 GK
 dJ
@@ -2863,8 +3229,8 @@ dJ
 dJ
 dJ
 dJ
-dJ
-dJ
+md
+md
 dJ
 dJ
 dJ
@@ -2985,12 +3351,12 @@ hd
 hd
 hd
 hd
+hd
 GK
 GK
 GK
 GK
-GK
-GK
+AV
 GK
 GK
 GK
@@ -3002,15 +3368,15 @@ GK
 GK
 HO
 dJ
+dJ
+dJ
+HO
+md
 HO
 dJ
 HO
+YJ
 dJ
-HO
-dJ
-HO
-dJ
-HO
 dJ
 HO
 GK
@@ -3127,8 +3493,8 @@ hd
 hd
 hd
 hd
-GK
-GK
+hd
+hd
 GK
 GK
 GK
@@ -3269,14 +3635,14 @@ md
 hd
 hd
 hd
+hd
+hd
 GK
 GK
 GK
 GK
 GK
-GK
-GK
-HO
+dJ
 dJ
 HO
 dJ
@@ -3292,7 +3658,7 @@ HO
 dJ
 HO
 dJ
-HO
+dJ
 dJ
 HO
 dJ
@@ -3411,9 +3777,9 @@ md
 hd
 hd
 hd
-GK
-GK
-GK
+hd
+hd
+hd
 GK
 GK
 GK
@@ -3553,9 +3919,9 @@ Zn
 hd
 hd
 hd
-GK
-GK
-GK
+hd
+hd
+hd
 GK
 GK
 GK
@@ -3568,7 +3934,7 @@ HO
 GK
 GK
 GK
-HO
+dJ
 dJ
 HO
 dJ
@@ -3695,9 +4061,9 @@ Zn
 hd
 hd
 hd
-GK
-GK
-GK
+hd
+hd
+hd
 GK
 GK
 GK
@@ -3705,7 +4071,7 @@ GK
 dJ
 dJ
 dJ
-dJ
+YJ
 dJ
 GK
 GK
@@ -3837,9 +4203,9 @@ Zn
 hd
 hd
 hd
-GK
-GK
-GK
+hd
+hd
+hd
 GK
 GK
 GK
@@ -3848,12 +4214,12 @@ HO
 dJ
 HO
 dJ
-HO
+dJ
 GK
 GK
 GK
 GK
-ds
+fu
 GK
 GK
 GK
@@ -3954,8 +4320,8 @@ hd
 hd
 hd
 GK
-Nc
-Nc
+KX
+KX
 Dr
 YN
 Xw
@@ -3979,9 +4345,9 @@ md
 hd
 hd
 hd
-GK
-GK
-GK
+hd
+hd
+hd
 GK
 GK
 GK
@@ -4001,7 +4367,7 @@ GK
 GK
 GK
 GK
-GK
+fu
 GK
 GK
 GK
@@ -4121,10 +4487,10 @@ md
 hd
 hd
 hd
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
 GK
 GK
 GK
@@ -4145,9 +4511,9 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
+md
+md
+md
 GK
 GK
 GK
@@ -4263,10 +4629,10 @@ md
 hd
 hd
 hd
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
 GK
 GK
 GK
@@ -4277,20 +4643,20 @@ dJ
 dJ
 GK
 GK
+Dr
+Dr
+Dr
+Dr
+Dr
 GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+md
+md
+md
+md
+md
 GK
 GK
 hd
@@ -4405,34 +4771,34 @@ md
 hd
 hd
 hd
+hd
+hd
+hd
+hd
 GK
+pL
 GK
-GK
-GK
-GK
-ds
-GK
-HO
+dJ
 dJ
 HO
 dJ
 HO
 GK
 GK
+Dr
+Jp
+ZT
+WA
+Dr
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+md
+md
+md
+md
+md
+md
 GK
 GK
 hd
@@ -4547,10 +4913,10 @@ md
 hd
 hd
 hd
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
 GK
 GK
 GK
@@ -4561,20 +4927,20 @@ dJ
 dJ
 GK
 GK
+Dr
+ee
+ee
+ee
+Ab
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-ds
-GK
-GK
-GK
+md
+md
+md
+md
+md
+md
 GK
 GK
 hd
@@ -4689,33 +5055,33 @@ hd
 hd
 hd
 hd
+hd
+hd
+hd
+hd
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-HO
+dJ
 dJ
 HO
 dJ
-HO
+dJ
+GK
+GK
+Dr
+HB
+jX
+ee
+Dr
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+md
+md
+md
+md
+md
 GK
 GK
 GK
@@ -4831,10 +5197,10 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
 GK
 GK
 GK
@@ -4845,19 +5211,19 @@ dJ
 dJ
 GK
 GK
+Dr
+my
+ee
+ee
+Dr
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+md
+md
+md
+md
+md
 GK
 GK
 GK
@@ -4973,11 +5339,11 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
 GK
 GK
 HO
@@ -4987,22 +5353,22 @@ dJ
 HO
 GK
 GK
+Dr
+as
+bM
+Oi
+Dr
 GK
 GK
 GK
 GK
+md
+md
+md
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
 hd
 hd
 hd
@@ -5115,11 +5481,11 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
 GK
 GK
 dJ
@@ -5129,22 +5495,22 @@ dJ
 dJ
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-ds
-GK
-GK
-GK
-GK
+Dr
+Dr
+Dr
+Dr
+Dr
+pL
 GK
 GK
 GK
 GK
 GK
 GK
+GK
+GK
+hd
+hd
 hd
 hd
 hd
@@ -5257,21 +5623,24 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
 GK
 GK
 HO
 dJ
-HO
+dJ
 dJ
 HO
 GK
 GK
 GK
+pa
+fG
+or
 GK
 GK
 GK
@@ -5281,12 +5650,9 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
 hd
 hd
 hd
@@ -5399,6 +5765,11 @@ hd
 hd
 hd
 hd
+hd
+hd
+hd
+hd
+hd
 GK
 GK
 GK
@@ -5415,20 +5786,15 @@ GK
 GK
 GK
 GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
+hd
 hd
 hd
 hd
@@ -5541,21 +5907,21 @@ hd
 hd
 hd
 hd
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
-GK
 hd
 hd
+hd
+hd
+hd
+hd
+GK
+GK
+GK
+GK
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -5974,17 +6340,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+GK
+GK
+GK
+md
+md
+md
+md
+GK
+GK
 hd
 hd
 hd
@@ -6112,22 +6478,22 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+kV
+kV
+kV
+kV
+kV
+kV
+GK
+GK
+md
+md
+md
+md
+md
+md
+GK
+GK
 hd
 hd
 hd
@@ -6254,22 +6620,22 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+kV
+mv
+Hl
+om
+ZV
+kV
+GK
+GK
+md
+md
+md
+md
+md
+md
+GK
+GK
 hd
 hd
 hd
@@ -6396,23 +6762,23 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+kV
+UK
+Lj
+tO
+om
+kV
+Dr
+Dr
+md
+md
+md
+md
+md
+md
+GK
+GK
+GK
 hd
 hd
 hd
@@ -6523,11 +6889,11 @@ GK
 GK
 la
 kD
-kY
+ua
 ta
-Nc
-HV
-fd
+KX
+pa
+fG
 GK
 GK
 hd
@@ -6537,24 +6903,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+kV
+Lr
+tO
+RE
+PY
+kV
+If
+gO
+Tf
+Dr
+md
+md
+md
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -6663,13 +7029,13 @@ HO
 GK
 GK
 GK
-Nc
-Nc
+KX
+KX
 be
 bE
-Nc
+KX
 wF
-So
+qg
 GK
 GK
 hd
@@ -6679,24 +7045,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+kV
+mz
+om
+om
+om
+kV
+ud
+ud
+bM
+Dr
+Rd
+KX
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -6821,24 +7187,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+kV
+kV
+kV
+Ab
+kV
+kV
+aO
+ud
+ud
+Ab
+KX
+KX
+GK
+GK
+Js
+GK
+GK
 hd
 hd
 hd
@@ -6963,24 +7329,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Dr
+Jp
+bM
+JB
+ud
+ud
+ud
+ud
+Dr
+KX
+KX
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7105,24 +7471,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Dr
+bM
+ud
+ud
+ud
+ud
+ee
+dr
+Dr
+uB
+KX
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7247,24 +7613,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Dr
+Dr
+Ab
+Dr
+Dr
+Dr
+Ab
+Dr
+Dr
+KX
+KX
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7389,24 +7755,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Dr
+hJ
+ee
+Ws
+Dr
+aW
+ee
+bM
+Dr
+GK
+GK
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7531,24 +7897,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Is
+fc
+ee
+ee
+Dr
+mX
+bM
+ee
+Dr
+GK
+GK
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7673,24 +8039,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+GK
+Dr
+sE
+ee
+ee
+Dr
+tK
+Rv
+cv
+Is
+GK
+Js
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7815,24 +8181,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+md
+md
+md
+Pg
+WA
+Dr
+By
+yK
+Dy
+Is
+GK
+GK
+GK
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -7957,24 +8323,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+Hy
+tO
+Dr
+PD
+Of
+dY
+Is
+GK
+Ye
+GK
+GK
+md
+md
+GK
 hd
 hd
 hd
@@ -8099,24 +8465,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+md
+Pg
+Dr
+Ko
+JB
+aO
+Dr
+GK
+GK
+GK
+md
+md
+md
+md
 hd
 hd
 hd
@@ -8241,24 +8607,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+md
+md
+Dr
+Dr
+md
+Dr
+Dr
+GK
+GK
+GK
+md
+md
+md
+md
 hd
 hd
 hd
@@ -8383,24 +8749,24 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+md
+md
+GK
+GK
+md
+md
+GK
+GK
+GK
+md
+md
+md
+md
+md
 hd
 hd
 hd
@@ -8526,22 +8892,22 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+md
+GK
+GK
+GK
+GK
+GK
+GK
+md
+md
+md
+md
+md
 hd
 hd
 hd
@@ -8669,20 +9035,20 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+GK
+GK
+GK
+GK
+GK
+GK
+GK
+GK
+md
+md
+md
+md
 hd
 hd
 hd
@@ -8801,7 +9167,7 @@ pD
 IO
 GK
 GK
-GK
+hd
 hd
 hd
 hd
@@ -8944,7 +9310,7 @@ En
 GK
 GK
 GK
-GK
+hd
 hd
 hd
 hd
@@ -9087,7 +9453,7 @@ GK
 GK
 GK
 GK
-GK
+hd
 hd
 hd
 hd
@@ -9230,7 +9596,7 @@ GK
 GK
 GK
 GK
-GK
+hd
 hd
 hd
 hd
@@ -9372,7 +9738,7 @@ md
 AV
 GK
 GK
-GK
+hd
 hd
 hd
 hd
@@ -14473,8 +14839,8 @@ TN
 tz
 TN
 TN
-Nc
-Nc
+KX
+KX
 TN
 TN
 TN
@@ -14615,8 +14981,8 @@ TN
 TN
 TN
 BN
-Nc
-Nc
+KX
+KX
 BN
 BN
 BN
@@ -14757,8 +15123,8 @@ TN
 BN
 BN
 BN
-Nc
-Nc
+KX
+KX
 BN
 BN
 BN
@@ -18325,12 +18691,12 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -18466,14 +18832,14 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+Dr
+md
+md
+Dr
+Dr
+Dr
+GK
+GK
 hd
 hd
 hd
@@ -18607,16 +18973,16 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+Dr
+md
+md
+rc
+HK
+Dr
+GK
+GK
+GK
 hd
 hd
 hd
@@ -18749,17 +19115,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+KX
+Gx
+md
+KX
+KX
+Dr
+md
+GK
+GK
+GK
 hd
 hd
 hd
@@ -18891,17 +19257,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+md
+pT
+HL
+Dr
+md
+md
+GK
+GK
 hd
 hd
 hd
@@ -19033,17 +19399,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+md
+md
+md
+md
+KX
+KX
+md
+md
+vF
+GK
 hd
 hd
 hd
@@ -19175,17 +19541,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+aQ
+md
+md
+md
+So
+KX
+md
+md
+GK
+GK
 hd
 hd
 hd
@@ -19317,17 +19683,17 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+GK
+Dr
+md
+md
+md
+bE
+Dr
+md
+GK
+GK
+GK
 hd
 hd
 hd
@@ -19460,15 +19826,15 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+Dr
+Dr
+Dr
+md
+Dr
+Dr
+GK
+GK
+GK
 hd
 hd
 hd
@@ -19603,13 +19969,13 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
-hd
-hd
-hd
+md
+md
+md
+GK
+GK
+GK
+GK
 hd
 hd
 hd
@@ -19746,10 +20112,10 @@ hd
 hd
 hd
 hd
-hd
-hd
-hd
-hd
+md
+md
+GK
+GK
 hd
 hd
 hd

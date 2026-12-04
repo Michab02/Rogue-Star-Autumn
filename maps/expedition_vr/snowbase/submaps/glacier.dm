@@ -7,6 +7,8 @@
 #include "farmland.dmm"
 #include "frozenlake.dmm"
 #include "cultfarm.dmm"
+#include "frozenhome.dmm"
+#include "collapsedstoreroom.dmm"
 #endif
 
 // The glacier is the mining Z-level. There is only one pool of POIs.
@@ -18,7 +20,7 @@
 /**************
  * Ice Caves *
  **************/
-
+/*
 /datum/map_template/surface/glacier/frozenfarm
 	name = "Frozen Farm"
 	desc = "A farm lost to the ice."
@@ -49,6 +51,19 @@
 	mappath = 'maps/expedition_vr/snowbase/submaps/cultfarm.dmm'
 	cost = 10
 
+/datum/map_template/surface/glacier/frozenhome
+	name = "Frozen Home"
+	desc = "A home lost to the ice."
+	mappath = 'maps/expedition_vr/snowbase/submaps/frozenhome.dmm'
+	cost = 10
+
+
+/datum/map_template/surface/glacier/collapsedstoreroom
+	name = "Collapsed Storeroom"
+	desc = "A storeroom buried in the glacier."
+	mappath = 'maps/expedition_vr/snowbase/submaps/collapsedstoreroom.dmm'
+	cost = 5
+*/
 /*****************
  * OLD Ice Caves *
  *****************/
