@@ -747,16 +747,19 @@
 
 	initial_restricted_waypoints = list("Central Command Shuttlepad" = list("cc_shuttlepad"))
 
-	extra_z_levels = list(Z_LEVEL_SPACE_ROCKS)
+	extra_z_levels = list()
 	var/mob_announce_cooldown = 0
 
 /////SD Starts at V3b to pick up crew refuel and repair (And to make sure it doesn't spawn on hazards)
 /obj/effect/overmap/visitable/sector/virgo3b/Initialize()
+	if(using_map.name != "StellarDelight")
+		return ..()
+
+	extra_z_levels |= Z_LEVEL_SPACE_ROCKS
+	initial_generic_waypoints = list("sr-c","sr-n","sr-s")
 	. = ..()
-	if(using_map.name == "StellarDelight")
-		initial_generic_waypoints = list("sr-c","sr-n","sr-s")
-		for(var/obj/effect/overmap/visitable/ship/stellar_delight/sd in world)
-			sd.forceMove(loc, SOUTH)
+	for(var/obj/effect/overmap/visitable/ship/stellar_delight/sd in world)
+		sd.forceMove(loc, SOUTH)
 
 /obj/effect/overmap/visitable/sector/virgo3b/Crossed(var/atom/movable/AM)
 	. = ..()

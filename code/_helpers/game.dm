@@ -346,7 +346,7 @@
 // then adds additional mobs or objects if they are in range 'smartly',
 // based on their presence in lists of players or registered objects
 // Type: 1-audio, 2-visual, 0-neither
-/proc/get_mobs_and_objs_in_view_fast(var/turf/T, var/range, var/type = 1, var/remote_ghosts = TRUE)
+/proc/get_mobs_and_objs_in_view_fast(var/turf/T, var/range, var/type = 1, var/remote_ghosts = TRUE, var/include_speech_only_listeners = TRUE, var/include_objects = TRUE) // RS Edit: Listening Object Registry (Lira, December 2026)
 	var/list/mobs = list()
 	var/list/objs = list()
 
@@ -373,7 +373,10 @@
 
 	for(var/thing in hear)
 		if(istype(thing, /obj)) //Can't use isobj() because /atom/movable returns true in that
-			objs += thing
+			// RS Edit Start: Instrument Listener Optimization (Lira, December 2026)
+			if(include_objects)
+				objs += thing
+			// RS Edit End
 			hearturfs |= get_turf(thing)
 		if(ismob(thing))
 			mobs += thing
@@ -400,11 +403,23 @@
 						mobs |= M
 
 	// RS Add: Allow multichar characters to hear in containers (Lira, January 2026)
-	for(var/mob/living/M in living_mob_list)
-		if(!M || M.client || !M.teleop || !M.teleop.client)
+	// RS Edit Start: Teleop Registry (Lira, December 2026)
+	var/list/teleopPositions
+	for(var/mob/living/M in teleop_bodies)
+		if(!M || M.client || !M.teleop?.client)
 			continue
-		if(get_turf(M) in hearturfs)
-			mobs |= M
+		if(!(get_turf(M) in hearturfs) || (M in mobs))
+			continue
+		var/position = teleop_bodies[M]
+		if(!position || position > length(living_mob_list) || living_mob_list[position] != M)
+			position = living_mob_list.Find(M)
+			teleop_bodies[M] = position
+		if(position)
+			LAZYADD(teleopPositions, position)
+	if(teleopPositions)
+		for(var/position in sortTim(teleopPositions))
+			mobs += living_mob_list[position]
+	// RS Edit End
 
 	// RS ADD START
 	for(var/mob/living/M in GLOB.npc_workers)
@@ -412,10 +427,14 @@
 			mobs |= M
 	// RS ADD END
 
-	//For objects below the top level who still want to hear
-	for(var/obj in listening_objects)
-		if(get_turf(obj) in hearturfs)
-			objs |= obj
+	// RS Edit Start: Instrument Listener Optimization (Lira, December 2026)
+	if(include_objects)
+		//For objects below the top level who still want to hear
+		var/list/object_listeners = include_speech_only_listeners ? listening_objects : non_speech_listening_objects // RS Add: Listening Object Registry (Lira, December 2026)
+		for(var/obj in object_listeners) // RS Edit: Listening Object Registry (Lira, December 2026)
+			if(get_turf(obj) in hearturfs)
+				objs |= obj
+	// RS Edit End
 
 	return list("mobs" = mobs, "objs" = objs)
 

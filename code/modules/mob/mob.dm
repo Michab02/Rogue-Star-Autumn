@@ -1,11 +1,20 @@
 //////////////////////////////////////////////////////////////////////////////
 // Updated by Lira for Rogue Star September 2026: Mob Deletion Optimization //
 //////////////////////////////////////////////////////////////////////////////
+// Updated by Lira for Rogue Star December 2026: Teleop Registry /////////////
+//////////////////////////////////////////////////////////////////////////////
 
 /mob/Destroy()//This makes sure that mobs withGLOB.clients/keys are not just deleted from the game.
 	mob_list -= src
 	dead_mob_list -= src
 	living_mob_list -= src
+	// RS Add Start: Teleop Registry (Lira, December 2026)
+	if(teleop)
+		setTeleop(null)
+	for(var/mob/living/body in teleop_bodies)
+		if(body.teleop == src)
+			body.setTeleop(null)
+	// RS Add End
 	unset_machine()
 	qdel(hud_used)
 	clear_fullscreen()
@@ -48,11 +57,23 @@
 		dead_mob_list += src
 	else
 		living_mob_list += src
+		// RS Add Start: Turret Optimization (Lira, December 2026)
+		if(isliving(src) && isturf(loc))
+			SEND_SIGNAL(loc, COMSIG_TURF_LIVING_APPEARED, src)
+		// RS Add End
 	lastarea = get_area(src)
 	set_focus(src) // VOREStation Add - Key Handling
 	hook_vr("mob_new",list(src)) //VOREStation Code
 	update_transform() // Some mobs may start bigger or smaller than normal.
 	return ..()
+
+// RS Add: Teleop Registry (Lira, December 2026)
+/mob/proc/setTeleop(mob/controller)
+	teleop = QDELETED(src) || QDELETED(controller) ? null : controller
+	if(teleop && isliving(src))
+		teleop_bodies[src] = living_mob_list.Find(src)
+	else
+		teleop_bodies -= src
 
 /mob/proc/show_message(msg, type, alt, alt_type)//Message, type of message (1 or 2), alternative message, alt message type (1 or 2)
 	var/time = say_timestamp()
@@ -119,7 +140,7 @@
 /mob/audible_message(var/message, var/deaf_message, var/hearing_distance, var/self_message, var/radio_message, var/runemessage)
 
 	var/range = hearing_distance || world.view
-	var/list/hear = get_mobs_and_objs_in_view_fast(get_turf(src),range,remote_ghosts = FALSE)
+	var/list/hear = get_mobs_and_objs_in_view_fast(get_turf(src),range,remote_ghosts = FALSE, include_speech_only_listeners = !!radio_message) // RS Edit: Listening Object Registry (Lira, December 2026)
 
 	var/list/hearing_mobs = hear["mobs"]
 	var/list/hearing_objs = hear["objs"]
@@ -1391,8 +1412,12 @@ GLOBAL_LIST_EMPTY_TYPED(living_players_by_zlevel, /list)
 
 // RS Add: Computer and Related Machinery Idle Processing (Lira, October 2026)
 /mob/vv_edit_var(var_name, new_value)
+	if(var_name == NAMEOF(src, teleop) && !isnull(new_value) && !ismob(new_value))
+		return FALSE
 	. = ..()
 	if(.)
+		if(var_name == NAMEOF(src, teleop))
+			setTeleop(new_value)
 		cloning_state_changed()
 		if(var_name == "lying" && isturf(loc))
 			SEND_SIGNAL(loc, COMSIG_TURF_PATIENT_POSTURE_CHANGED, src)
